@@ -39,7 +39,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@octokit/app": "^3.0.0",
+    "@octokit/app": "^16.1.2",
     "@octokit/request": "^3.0.3",
     "@octokit/rest": "^16.3.2",
     "argparse": "^2.0.0",
